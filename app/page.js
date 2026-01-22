@@ -131,7 +131,7 @@ function MovieGrid() {
            filter === 'recent' ? 'Recently Viewed' :
            filter === 'trending' ? 'Trending Now' :
            filter === 'tv' ? 'Popular Series' :
-           filter === 'movie' ? 'Blockbuster Movies' : 'Recommended For You'}
+           filter === 'movie' ? 'Blockbuster Movies' : 'Recommended Lei You'}
           <div className="h-1 w-12 bg-red-600 rounded-full"></div>
         </h2>
       </div>
