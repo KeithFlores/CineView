@@ -34,7 +34,7 @@ export default function Sidebar({ isOpen, setIsOpen }) {
       <aside className={`fixed left-0 top-0 h-full w-64 bg-[#050505] border-r border-white/10 flex flex-col z-[70] transition-transform duration-300 lg:translate-x-0 ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}>
         <div className="p-8 flex items-center justify-between">
           <Link href="/" className="text-red-600 font-black text-2xl italic uppercase tracking-tighter">
-            LEI<span className="text-white">View</span>
+            CINE<span className="text-white">View</span>
           </Link>
           <button onClick={() => setIsOpen(false)} className="lg:hidden text-gray-400 hover:text-white">
             <X size={24} />
