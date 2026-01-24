@@ -9,16 +9,16 @@ export default function Toast() {
 
   useEffect(() => {
     const handleToast = (e) => {
-      // Extract message from event
+      
       const msg = e.detail;
       setMessage(msg);
       
-      // If it says "Removed", maybe we show a different style
+      
       setIsError(msg.toLowerCase().includes("removed"));
       
       setVisible(true);
 
-      // Auto-hide
+      
       const timer = setTimeout(() => {
         setVisible(false);
       }, 3000);
@@ -26,7 +26,7 @@ export default function Toast() {
       return () => clearTimeout(timer);
     };
 
-    // We listen to both window AND document just to be 100% sure
+    
     window.addEventListener("showToast", handleToast);
     document.addEventListener("showToast", handleToast);
 

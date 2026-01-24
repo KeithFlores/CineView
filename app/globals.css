@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  /* We are forcing a dark theme for that cinematic feel */
+
   --background: #050505; 
   --foreground: #ffffff;
-  --accent: #e50914; /* Netflix Red */
+  --accent: #e50914;
 }
 
-/* Custom Scrollbar to make it look professional (TC8) */
+
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -32,7 +32,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Adds a nice glow to your movie cards on hover */
+
 .movie-card-glow:hover {
   box-shadow: 0 0 20px rgba(229, 9, 20, 0.2);
 }

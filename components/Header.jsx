@@ -50,12 +50,12 @@ export default function Header({ onMenuClick }) {
     <header className="fixed top-0 right-0 left-0 lg:left-64 h-20 bg-black/80 backdrop-blur-xl border-b border-white/10 z-[100]">
       <div className="h-full px-4 md:px-12 flex items-center justify-between gap-2 md:gap-8">
         
-        {/* Mobile Menu Button */}
+       
         <button onClick={onMenuClick} className="lg:hidden p-2 text-gray-400 shrink-0">
           <Menu className="w-6 h-6" />
         </button>
 
-        {/* Search Bar */}
+        
         <form onSubmit={handleSearch} className="flex-1 max-w-2xl min-w-[100px]">
           <div className="relative group">
             <Search className="absolute left-3 md:left-4 top-1/2 -translate-y-1/2 text-gray-500 w-4 h-4 md:w-5 md:h-5" />
@@ -69,7 +69,7 @@ export default function Header({ onMenuClick }) {
           </div>
         </form>
 
-        {/* Icons Section */}
+       
         <div className="flex items-center gap-1 md:gap-4 shrink-0">
           
           <div className="relative" ref={dropdownRef}>
@@ -83,7 +83,7 @@ export default function Header({ onMenuClick }) {
               )}
             </button>
 
-            {/* Dropdown */}
+            
             {showNotifs && (
               <div className="absolute top-full mt-3 right-[-10px] md:right-0 w-[280px] md:w-80 bg-[#0f0f0f] border border-white/10 rounded-2xl shadow-2xl z-[110] animate-in fade-in zoom-in-95">
                 <div className="p-4 border-b border-white/5 flex justify-between items-center bg-white/5">
@@ -108,7 +108,7 @@ export default function Header({ onMenuClick }) {
             )}
           </div>
 
-          {/* User Icon Container */}
+          
           <div className="w-8 h-8 md:w-10 md:h-10 rounded-xl bg-gradient-to-tr from-red-600 to-red-900 flex items-center justify-center border border-white/10 shrink-0 ml-1 md:ml-0">
             <User className="w-4 h-4 md:w-5 md:h-5 text-white" />
           </div>

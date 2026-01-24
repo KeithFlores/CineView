@@ -22,7 +22,7 @@ export default function Sidebar({ isOpen, setIsOpen }) {
 
   return (
     <>
-      {/* Mobile Overlay */}
+      
       {isOpen && (
         <div 
           className="fixed inset-0 bg-black/80 backdrop-blur-sm z-[60] lg:hidden"
@@ -30,7 +30,7 @@ export default function Sidebar({ isOpen, setIsOpen }) {
         />
       )}
 
-      {/* Sidebar - Fixed Width at w-64 */}
+      
       <aside className={`fixed left-0 top-0 h-full w-64 bg-[#050505] border-r border-white/10 flex flex-col z-[70] transition-transform duration-300 lg:translate-x-0 ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}>
         <div className="p-8 flex items-center justify-between">
           <Link href="/" className="text-red-600 font-black text-2xl italic uppercase tracking-tighter">

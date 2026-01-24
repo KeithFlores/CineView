@@ -64,7 +64,7 @@ function MovieGrid() {
     localStorage.setItem("recent", JSON.stringify(updated));
   };
 
-  // --- DETAIL VIEW (Now Responsive) ---
+  
   if (selectedMovie) {
     return (
       <div className="max-w-6xl mx-auto animate-in fade-in slide-in-from-bottom-4 duration-500 pb-20">
@@ -76,7 +76,7 @@ function MovieGrid() {
           Back to Browse
         </button>
 
-        {/* This is the responsive grid you asked about */}
+        
         <div className="grid grid-cols-1 lg:grid-cols-[380px_1fr] gap-8 lg:gap-12">
           <div className="relative h-[400px] md:h-[550px] rounded-3xl overflow-hidden shadow-2xl border border-white/10">
             <Image 
@@ -121,7 +121,7 @@ function MovieGrid() {
     );
   }
 
-  // --- GRID VIEW ---
+ 
   return (
     <div className="max-w-7xl mx-auto pb-20">
       <div className="mb-8">
